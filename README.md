@@ -1,3 +1,5 @@
+> 本工具已整合進 tw-toolbox：https://github.com/zenyi0910/tw-toolbox ，歡迎到那邊點 star
+
 # tw-invoice-checker — 台灣統一發票對獎 CLI
 
 輸入發票號碼（完整 8 碼或末三碼），自動抓財政部稅務入口網公布的最新一期中獎號碼並比對中獎金額。純 Python 標準函式庫，無第三方依賴。
